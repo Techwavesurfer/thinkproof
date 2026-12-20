@@ -46,6 +46,8 @@ We tested it on four reference lists, 26 references in total. Some were real, so
 
 We also tested it in the normal claude.ai chat with three cases: a made-up source, a wrong year and an open research question. All three passed.
 
+In automated tests we asked Claude the same questions with and without Thinkproof, three times each. With Thinkproof, Claude gave a link you can check for every real source 3 times out of 3. Without it, 0 times out of 3.
+
 ## How it works
 
 Thinkproof makes Claude work in six steps:
