@@ -2,7 +2,7 @@
   "name": "thinkproof",
   "displayName": "Thinkproof",
   "version": "0.1.0",
-  "description": "Stops Claude from handing you fake sources. Checks every citation and reference against Crossref, OpenAlex, arXiv and Semantic Scholar, flags made-up ones, fixes wrong details and shows how each was checked. For essays, theses, reports and research.",
+  "description": "Catches fake and wrong sources before Claude answers. Checks every citation and reference against Crossref, OpenAlex, arXiv and Semantic Scholar, fixes wrong details and shows how it checked. For essays, theses, reports and research.",
   "author": {
     "name": "Thinkproof contributors"
   },
@@ -10,12 +10,15 @@
   "repository": "https://github.com/Techwavesurfer/thinkproof",
   "license": "MIT",
   "keywords": [
-    "fake-sources",
+    "citations",
+    "references",
+    "fake-citations",
+    "hallucinated-references",
     "citation-checker",
     "reference-checker",
-    "hallucination",
-    "fact-checking",
-    "citations",
+    "fact-check",
+    "verification",
+    "sources",
     "bibliography",
     "doi",
     "research",
@@ -25,8 +28,8 @@
     "students",
     "crossref",
     "openalex",
-    "semantic-scholar",
-    "arxiv"
+    "arxiv",
+    "semantic-scholar"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/Techwavesurfer/thinkproof#readme",

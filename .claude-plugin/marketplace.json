@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "thinkproof",
-      "description": "Stops Claude from handing you fake sources. Checks every citation and reference against Crossref, OpenAlex, arXiv and Semantic Scholar, flags made-up ones, fixes wrong details and shows how each was checked. For essays, theses, reports and research.",
+      "description": "Catches fake and wrong sources before Claude answers. Checks every citation and reference against Crossref, OpenAlex, arXiv and Semantic Scholar, fixes wrong details and shows how it checked. For essays, theses, reports and research.",
       "version": "0.1.0",
       "source": "./"
     }

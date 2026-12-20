@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-# Thinkproof
+# Thinkproof: catch fake citations before you hand in your work
 
-**Thinkproof stops your AI assistant from handing you fake sources.**
+**Thinkproof is a Claude skill and citation checker. It stops your AI assistant from handing you fake sources, also called hallucinated references.**
 
 You ask an AI for sources for your essay, thesis or report. You get a neat list. Some of those sources may not exist. The author is real, the journal sounds right, the link goes nowhere. If you hand that in, it's your name on it.
 
