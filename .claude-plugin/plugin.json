@@ -6,9 +6,24 @@
   "author": {
     "name": "Thinkproof contributors"
   },
+  "homepage": "https://github.com/Techwavesurfer/thinkproof",
+  "repository": "https://github.com/Techwavesurfer/thinkproof",
   "license": "MIT",
-  "keywords": ["research", "analysis", "fact-check", "citations", "hallucination", "verification", "literature-review"],
+  "keywords": [
+    "research",
+    "analysis",
+    "fact-check",
+    "citations",
+    "hallucination",
+    "verification",
+    "literature-review"
+  ],
   "network": {
-    "hosts": ["api.crossref.org", "api.openalex.org", "export.arxiv.org", "api.semanticscholar.org"]
+    "hosts": [
+      "api.crossref.org",
+      "api.openalex.org",
+      "export.arxiv.org",
+      "api.semanticscholar.org"
+    ]
   }
 }

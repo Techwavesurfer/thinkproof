@@ -26,7 +26,9 @@ A one-paragraph answer with one citation still goes through verify-before-delive
 | 5 | `answer-first-report` | The deliverable, answer in the first lines | Never |
 | 6 | `red-team-review` | Strongest objections, fixed or disclosed | Quick factual lookups (one claim, one source) |
 
-Announce each step in one line ("Step 3/6 – logging sources") so the user can follow.
+Announce each step in one short line while you work ("Step 3/6 – logging sources") so the user can follow.
+These announcements belong in your working messages only. **The final deliverable never starts with
+process talk** (steps, tools, sandbox, blocked APIs). It starts with the answer; see `answer-first-report`.
 
 ## Rules
 

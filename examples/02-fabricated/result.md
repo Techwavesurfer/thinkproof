@@ -2,7 +2,7 @@
 
 **Gate: FAILED** · 6 references · ✅ 0 exist · ⚠️ 0 mismatch · ❌ 6 not found
 
-Checked against Crossref, OpenAlex, arXiv and Semantic Scholar on 2026-12-20 15:04 UTC (Thinkproof 0.1.0).
+Checked against Crossref, OpenAlex, arXiv and Semantic Scholar on 2026-12-20 15:28 UTC (Thinkproof 0.1.0).
 
 | # | Status | Reference | Finding |
 |---|---|---|---|
@@ -44,7 +44,7 @@ These exist in the indexes and are the closest by title. Read them before citing
 
 **#6** Vaswani, A., & Shazeer, N. (2018). Attention is all you need 2: Scaling sparse transformers to a trillion parameters. arXiv:1806.04512
 - Ivanov, Dryden, Ben‐Nun (2020) Data Movement Is All You Need: A Case Study on Optimizing Transformers. *arXiv*. https://doi.org/10.48550/arxiv.2007.00072
-- Vaswani, Shazeer, Parmar (2025) Attention Is All You Need. https://doi.org/10.65215/ctdc8e75
+- Vaswani, Shazeer, Parmar (2025) Attention Is All You Need. https://doi.org/10.65215/ysbyhc05
 - Jaszczur, Chowdhery, Mohiuddin (2021) Sparse is Enough in Scaling Transformers. *neural information processing systems*. https://doi.org/10.48550/arxiv.2111.12763
 
 

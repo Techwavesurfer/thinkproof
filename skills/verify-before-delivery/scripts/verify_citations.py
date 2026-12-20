@@ -468,7 +468,10 @@ def compare(ref: Dict, cand: Dict) -> Dict:
     doi_ok: Optional[bool] = None
     if ref["doi"] and cand.get("doi"):
         doi_ok = ref["doi"] == cand["doi"]
-    score = sim + (0.05 if author_ok else 0) + {0: 0.05, 1: 0.03}.get(year_diff, 0) + (0.05 if doi_ok else 0)
+    # Prefer the version published where the reference says (journal over preprint copy).
+    venue = norm(cand.get("venue") or "")
+    venue_ok = len(venue) >= 6 and (" " + venue + " ") in raw_n
+    score = sim + (0.08 if venue_ok else 0) + (0.05 if author_ok else 0) + {0: 0.05, 1: 0.03}.get(year_diff, 0) + (0.05 if doi_ok else 0)
     return {"sim": sim, "author_ok": author_ok, "year_diff": year_diff, "doi_ok": doi_ok, "score": score}
 
 
@@ -491,6 +494,10 @@ def verdict_for(ref: Dict, cand: Dict, cmp: Dict) -> Tuple[str, List[str]]:
 
 
 def best_of(ref: Dict, cands: List[Dict]) -> Tuple[Optional[Dict], Optional[Dict]]:
+    # Publisher metadata (Crossref) is authoritative for a DOI: drop other sources'
+    # copies of the same DOI, so we never "shop" for the year that agrees with the citation.
+    crossref_dois = {c["doi"] for c in cands if c and c.get("source") == "Crossref" and c.get("doi")}
+    cands = [c for c in cands if c and (c.get("source") == "Crossref" or c.get("doi") not in crossref_dois)]
     best, best_cmp = None, None
     for c in cands:
         if not c or not c.get("title"):

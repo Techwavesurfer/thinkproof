@@ -44,7 +44,7 @@ Real run on three bibliographies ([examples/](examples/)):
 **Claude Code**
 
 ```bash
-claude plugin marketplace add <github-owner>/thinkproof
+claude plugin marketplace add Techwavesurfer/thinkproof
 claude plugin install thinkproof@thinkproof
 ```
 

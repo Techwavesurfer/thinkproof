@@ -4,7 +4,7 @@
 set -u
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 SCRIPT="$ROOT/skills/verify-before-delivery/scripts/verify_citations.py"
-for ex in 01-real 02-fabricated 03-mixed; do
+for ex in 01-real 02-fabricated 03-mixed 04-recent-and-obscure; do
   python3 "$SCRIPT" "$ROOT/examples/$ex/references.txt" --quiet \
     --out "$ROOT/examples/$ex/result.md" --json "$ROOT/examples/$ex/result.json"
   echo "$ex: exit $?"

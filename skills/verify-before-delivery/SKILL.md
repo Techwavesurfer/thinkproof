@@ -69,7 +69,11 @@ Mark each `OK` or `FIX`. Fix every `FIX` before delivery.
 - **Gate PASSED**: all references EXISTS, all numbers OK, unverifiable items disclosed. Continue to `answer-first-report`.
 - **Gate FAILED**: fix, then run the full check again. Do not skip the re-run.
 
-Always include a short verification note in the deliverable, e.g.:
+When the user only asked to check references, **open your reply with the verdict** ("Two of your four
+references need fixing, one could not be found."), then the table. Put how you checked (script or web-search
+fallback, blocked APIs) in one line at the end, not at the top.
+
+Always include a short verification note at the end of the deliverable, e.g.:
 > Verification: 12 references checked against Crossref, OpenAlex, arXiv and Semantic Scholar on 2026-12-20 – 12 exist. 9 numbers checked against sources – all match.
 
 ## Optional settings (environment variables)

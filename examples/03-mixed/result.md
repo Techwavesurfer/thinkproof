@@ -2,7 +2,7 @@
 
 **Gate: FAILED** · 8 references · ✅ 4 exist · ⚠️ 2 mismatch · ❌ 2 not found
 
-Checked against Crossref, OpenAlex, arXiv and Semantic Scholar on 2026-12-20 15:05 UTC (Thinkproof 0.1.0).
+Checked against Crossref, OpenAlex, arXiv and Semantic Scholar on 2026-12-20 15:28 UTC (Thinkproof 0.1.0).
 
 | # | Status | Reference | Finding |
 |---|---|---|---|

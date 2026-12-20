@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "checked_at": "2026-12-20 15:28 UTC",
+    "version": "0.1.0",
+    "license": {
+      "tier": "free",
+      "license_key_present": "no",
+      "note": "License keys have no effect in this version."
+    }
+  },
+  "results": [
+    {
+      "reference": "Dhuliawala, S., Komeili, M., Xu, J., Raileanu, R., Li, X., Celikyilmaz, A., & Weston, J. (2024). Chain-of-verification reduces hallucination in large language models. Findings of the Association for Computational Linguistics: ACL 2024. https://doi.org/10.18653/v1/2024.findings-acl.212",
+      "parsed": {
+        "title": "Chain-of-verification reduces hallucination in large language models",
+        "first_author": "Dhuliawala",
+        "year": 2024,
+        "doi": "10.18653/v1/2024.findings-acl.212",
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref DOI"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+        "authors": [
+          "Dhuliawala",
+          "Komeili",
+          "Xu",
+          "Raileanu",
+          "Li"
+        ],
+        "year": 2024,
+        "venue": "Findings of the Association for Computational Linguistics ACL 2024",
+        "doi": "10.18653/v1/2024.findings-acl.212",
+        "url": "https://doi.org/10.18653/v1/2024.findings-acl.212",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Chopra, F., Haaland, I., & Roth, C. (2020). Do people demand fact-checked news? Evidence from U.S. Democrats. Journal of Public Economics, 205, 104549.",
+      "parsed": {
+        "title": "Do people demand fact-checked news",
+        "first_author": "Chopra",
+        "year": 2020,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search",
+        "OpenAlex search",
+        "Semantic Scholar match",
+        "arXiv search"
+      ],
+      "status": "MISMATCH",
+      "issues": [
+        "year: index has 2022"
+      ],
+      "title_similarity": 0.95,
+      "match": {
+        "title": "Do people demand fact-checked news? Evidence from U.S. Democrats",
+        "authors": [
+          "Chopra",
+          "Haaland",
+          "Roth"
+        ],
+        "year": 2022,
+        "venue": "Journal of Public Economics",
+        "doi": "10.1016/j.jpubeco.2021.104549",
+        "url": "https://doi.org/10.1016/j.jpubeco.2021.104549",
+        "source": "Crossref"
+      },
+      "alternatives": [
+        {
+          "title": "The Demand for Fact-Checking",
+          "authors": [
+            "Chopra",
+            "Haaland",
+            "Roth"
+          ],
+          "year": 2021,
+          "venue": "",
+          "url": "https://doi.org/10.2139/ssrn.3842325",
+          "source": "Crossref"
+        },
+        {
+          "title": "Do People Value More Informative News?",
+          "authors": [
+            "Chopra",
+            "Haaland",
+            "Roth"
+          ],
+          "year": 2019,
+          "venue": "SSRN Electronic Journal",
+          "url": "https://doi.org/10.2139/ssrn.3342595",
+          "source": "Crossref"
+        }
+      ]
+    },
+    {
+      "reference": "Magesh, V., Surani, F., Dahl, M., Suzgun, M., Manning, C. D., & Ho, D. E. (2025). Hallucination-free? Assessing the reliability of leading AI legal research tools. Journal of Empirical Legal Studies. https://doi.org/10.1111/jels.12413",
+      "parsed": {
+        "title": "Hallucination-free",
+        "first_author": "Magesh",
+        "year": 2025,
+        "doi": "10.1111/jels.12413",
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref DOI"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 0.95,
+      "match": {
+        "title": "Hallucination‐Free? Assessing the Reliability of Leading\n                    AI\n                    Legal Research Tools",
+        "authors": [
+          "Magesh",
+          "Surani",
+          "Dahl",
+          "Suzgun",
+          "Manning"
+        ],
+        "year": 2025,
+        "venue": "Journal of Empirical Legal Studies",
+        "doi": "10.1111/jels.12413",
+        "url": "https://doi.org/10.1111/jels.12413",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Renault, T., & Mosleh, M. (2024). Fact-check fatigue: How repeated corrections erode trust in professional fact-checkers. Journal of Communication, 74(3), 233-251.",
+      "parsed": {
+        "title": "Fact-check fatigue: How repeated corrections erode trust in professional fact-checkers",
+        "first_author": "Renault",
+        "year": 2024,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search",
+        "OpenAlex search",
+        "Semantic Scholar match",
+        "arXiv search"
+      ],
+      "status": "NOT_FOUND",
+      "issues": [
+        "no index has a work with this title"
+      ],
+      "title_similarity": 0.427,
+      "match": null,
+      "alternatives": [
+        {
+          "title": "Checking how fact-checkers check",
+          "authors": [
+            "Lim"
+          ],
+          "year": 2018,
+          "venue": "Research &amp; Politics",
+          "url": "https://doi.org/10.1177/2053168018786848",
+          "source": "Crossref"
+        },
+        {
+          "title": "Emotional Atyachar (Trauma): Professional Identity Performance and Emotional Labour of Fact-checkers in India",
+          "authors": [
+            "Goswami",
+            "Soronen",
+            "Nikunen"
+          ],
+          "year": 2026,
+          "venue": "Communication &amp; Society",
+          "url": "https://doi.org/10.15581/003.39.1.035",
+          "source": "Crossref"
+        },
+        {
+          "title": "Nigeria’s 2027 elections: how fact-checkers can earn public trust",
+          "authors": [
+            "Amakoh"
+          ],
+          "year": 2026,
+          "venue": "",
+          "url": "https://doi.org/10.64628/aaj.sm6amff5q",
+          "source": "Crossref"
+        }
+      ]
+    }
+  ]
+}
