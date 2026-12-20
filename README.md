@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/thinkproof-bracket-check-dark.png">
+    <img src="assets/thinkproof-bracket-check.png" alt="Thinkproof logo: a check mark inside square brackets" width="120">
+  </picture>
+</p>
+
 # Thinkproof
 
 **Research and analysis skills for AI assistants, with a hard fact-check gate.**

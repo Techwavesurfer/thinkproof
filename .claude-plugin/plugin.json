@@ -25,5 +25,6 @@
       "export.arxiv.org",
       "api.semanticscholar.org"
     ]
-  }
+  },
+  "icon": "./.claude-plugin/icon.png"
 }

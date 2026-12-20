@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 24 24">
+  <title>Thinkproof — Bracket Check</title>
+  <rect width="24" height="24" rx="5.28" fill="#F7F5F0"/>
+  <path fill="#121A2B" d="M3.5 4.5H8.5V7H6V17H8.5V19.5H3.5ZM15.5 4.5H20.5V8H18V7H15.5ZM18 12.5H20.5V19.5H15.5V17H18Z"/>
+  <path fill="none" stroke="#1F9D6B" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" d="M8.8 12.6L11.8 15.6L20.65 7.8"/>
+</svg>
