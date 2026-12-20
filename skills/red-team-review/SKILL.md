@@ -18,6 +18,7 @@ Read the draft as the smartest person who disagrees with it. Your job is to find
 6. **Generalisation.** Does evidence from one market, population or period get stretched to another?
 7. **Certainty language.** Does the stated confidence match the evidence?
 8. **Missing perspective.** Which stakeholder or discipline would object, and on what grounds?
+9. **Claims about the sources.** Is every blanket statement true for each source ("all peer-reviewed", "all recent")? Label working papers, preprints and press articles as such.
 
 ## Output
 
