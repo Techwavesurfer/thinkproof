@@ -70,6 +70,10 @@ The check looks each reference up in four free scholarly databases: Crossref, Op
 | `answer-first-report` | Answer in the first lines, then evidence, limits, sources and the check line |
 | `red-team-review` | Reads the draft like a sceptical expert and fixes what it finds |
 
+## Also for ChatGPT and Gemini
+
+You can use the same method as a custom GPT in ChatGPT or as a Gem in Gemini. Copy the instructions from the [platforms](platforms/) folder and follow the short setup notes there. These versions check references with the assistant's web search. They are newer and less tested than the Claude version.
+
 ## Install for Claude Code
 
 **Claude Code**
