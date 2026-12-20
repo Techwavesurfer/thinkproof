@@ -31,7 +31,7 @@ Ask a research question and you get the short answer first, then the evidence, t
 
 1. Download the seven skill ZIP files from this repository's Releases page.
 2. In claude.ai, open Settings. Switch on "Create and edit files", then upload each ZIP as a skill. Check that all seven are switched on.
-3. Start a new chat and ask as usual. Thinkproof runs by itself whenever sources are involved.
+3. Start a new chat and ask as usual. Thinkproof starts on its own when sources are involved. If it doesn't, begin your message with "Use Thinkproof:".
 
 ## Does it work?
 
