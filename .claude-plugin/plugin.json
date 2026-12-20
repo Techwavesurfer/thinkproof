@@ -2,7 +2,7 @@
   "name": "thinkproof",
   "displayName": "Thinkproof",
   "version": "0.1.0",
-  "description": "Research & analysis with a hard fact-check gate: sharpen the question, plan, log every source, verify citations against Crossref, OpenAlex, arXiv and Semantic Scholar, then deliver an answer-first report that survived a red-team review.",
+  "description": "Stops Claude from handing you fake sources. Checks every citation and reference against Crossref, OpenAlex, arXiv and Semantic Scholar, flags made-up ones, fixes wrong details and shows how each was checked. For essays, theses, reports and research.",
   "author": {
     "name": "Thinkproof contributors"
   },
@@ -10,14 +10,28 @@
   "repository": "https://github.com/Techwavesurfer/thinkproof",
   "license": "MIT",
   "keywords": [
-    "research",
-    "analysis",
-    "fact-check",
-    "citations",
+    "fake-sources",
+    "citation-checker",
+    "reference-checker",
     "hallucination",
-    "verification",
-    "literature-review"
+    "fact-checking",
+    "citations",
+    "bibliography",
+    "doi",
+    "research",
+    "literature-review",
+    "academic-writing",
+    "thesis",
+    "students",
+    "crossref",
+    "openalex",
+    "semantic-scholar",
+    "arxiv"
   ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/Techwavesurfer/thinkproof#readme",
+  "supportUrl": "https://github.com/Techwavesurfer/thinkproof/blob/main/SUPPORT.md",
+  "privacyPolicyUrl": "https://github.com/Techwavesurfer/thinkproof/blob/main/PRIVACY.md",
   "network": {
     "hosts": [
       "api.crossref.org",
@@ -25,6 +39,5 @@
       "export.arxiv.org",
       "api.semanticscholar.org"
     ]
-  },
-  "icon": "./.claude-plugin/icon.png"
+  }
 }

@@ -114,6 +114,7 @@ skills/<name>/SKILL.md            the seven skills
 skills/verify-before-delivery/scripts/verify_citations.py
 scripts/                          tests and example runner
 examples/                         four bibliographies with results
+PRIVACY.md, SUPPORT.md            what data leaves your computer, how to get help
 evals/                            cases for `claude plugin eval`
 ```
 
