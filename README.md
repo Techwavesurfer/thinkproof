@@ -29,7 +29,7 @@ Ask a research question and you get the short answer first, then the evidence, t
 
 ## Get started in claude.ai
 
-1. Download the seven skill ZIP files from this repository's Releases page.
+1. Download the seven skill ZIP files from the [latest release](https://github.com/Techwavesurfer/thinkproof/releases/latest).
 2. In claude.ai, open Settings. Switch on "Create and edit files", then upload each ZIP as a skill. Check that all seven are switched on.
 3. Start a new chat and ask as usual. Thinkproof starts on its own when sources are involved. If it doesn't, begin your message with "Use Thinkproof:".
 
@@ -71,8 +71,6 @@ The check looks each reference up in four free scholarly databases: Crossref, Op
 | `red-team-review` | Reads the draft like a sceptical expert and fixes what it finds |
 
 ## Install for Claude Code
-
-> Thinkproof is not published yet. These are the planned install paths.
 
 **Claude Code**
 
