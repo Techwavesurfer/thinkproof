@@ -10,7 +10,7 @@
 **Research and analysis skills for AI assistants, with a hard fact-check gate.**
 Nothing that cites a source leaves the conversation until every reference is checked against the real scholarly indexes.
 
-AI assistants are good at research. They are also good at inventing a perfect-looking reference with a real author, a plausible journal and a DOI that leads nowhere. Thinkproof gives your assistant a method that ends in a check it cannot skip:
+AI assistants can research well. They can also invent a reference that looks perfect: a real author, a plausible journal and a DOI that leads nowhere. Thinkproof gives your assistant a method that ends in a check it cannot skip:
 
 ```
 sharpen the question → plan → log every source → VERIFY (hard gate) → answer-first report → red-team review
@@ -18,13 +18,14 @@ sharpen the question → plan → log every source → VERIFY (hard gate) → an
 
 ## What the gate catches
 
-Real run on three bibliographies ([examples/](examples/)):
+Real runs on four bibliographies ([examples/](examples/)), 26 of 26 references judged correctly:
 
 | Input | Result |
 |---|---|
 | 8 real references (APA, IEEE, arXiv) | 8 ✅ EXISTS, gate passed |
 | 6 invented references written like LLM hallucinations | 6 ❌ NOT_FOUND, gate failed |
 | 8 mixed: wrong year, DOI of another paper, 2 invented | each problem named, with the correct record or real alternatives |
+| 4 recent or obscure (2020–2024), one with a wrong year, one invented | 2 ✅, 1 ⚠️ year fixed, 1 ❌ |
 
 ```
 | 3 | ⚠️ MISMATCH | Ioannidis (2005). Why most published research findings are false … doi:10.1038/nature14539 |
@@ -76,7 +77,7 @@ python3 skills/verify-before-delivery/scripts/verify_citations.py references.txt
 - Input: one reference per line (any common style) or BibTeX.
 - Statuses: **EXISTS** (title, first author and year match), **MISMATCH** (real work, wrong details), **NOT_FOUND** (no index has it; real alternatives suggested).
 - Exit codes: `0` all exist · `1` gate failed · `2` input error · `3` no API reachable.
-- Polite by design: per-host rate limits (arXiv: one request every 3 seconds), retries on 429.
+- Rate limits per host (arXiv: one request every 3 seconds) and retries on 429, so it stays within each API's terms.
 
 Optional environment variables: `THINKPROOF_MAILTO` (Crossref polite pool), `OPENALEX_API_KEY`, `S2_API_KEY` (your own free keys for higher limits). `THINKPROOF_LICENSE_KEY` is reserved for a possible future paid tier and has no effect.
 
@@ -91,7 +92,7 @@ hooks/                            SessionStart hook: one-line pointer to using-t
 skills/<name>/SKILL.md            the seven skills
 skills/verify-before-delivery/scripts/verify_citations.py
 scripts/                          tests and example runner
-examples/                         three real bibliographies with results
+examples/                         four bibliographies with results
 evals/                            cases for `claude plugin eval`
 ```
 
