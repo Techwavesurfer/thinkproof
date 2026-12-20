@@ -7,45 +7,68 @@
 
 # Thinkproof
 
-**Research and analysis skills for AI assistants, with a hard fact-check gate.**
-Nothing that cites a source leaves the conversation until every reference is checked against the real scholarly indexes.
+**Thinkproof stops your AI assistant from handing you fake sources.**
 
-AI assistants can research well. They can also invent a reference that looks perfect: a real author, a plausible journal and a DOI that leads nowhere. Thinkproof gives your assistant a method that ends in a check it cannot skip:
+You ask an AI for sources for your essay, thesis or report. You get a neat list. Some of those sources may not exist. The author is real, the journal sounds right, the link goes nowhere. If you hand that in, it's your name on it.
 
-```
-sharpen the question → plan → log every source → VERIFY (hard gate) → answer-first report → red-team review
-```
+Thinkproof is a set of seven skills for Claude. Before Claude gives you an answer with sources, it has to check every one of them. It flags the fake ones, fixes wrong details and tells you how it checked.
 
-## What the gate catches
+## What you get
 
-Real runs on four bibliographies ([examples/](examples/)), 26 of 26 references judged correctly:
+Paste in a reference list and ask "Are these correct?". You get back something like this:
+
+| # | Reference | Status | What to do |
+|---|---|---|---|
+| 1 | LeCun, Bengio & Hinton (2015), *Deep learning* | ✅ Exists | Keep it |
+| 2 | Smith & Patel (2021), *Cognitive load and trust calibration…* | ❌ Not found | Remove it or replace it |
+| 3 | Chopra, Haaland & Roth (2020), *Do people demand fact-checked news?* | ⚠️ Wrong year | Change 2020 to 2022 |
+
+For a not-found source, Thinkproof suggests real papers on the same topic. At the end it tells you how it checked, for example: "Verification: 3 of 3 references checked (web search, 2026-12-20). Result: 1 exists, 1 corrected, 1 not found."
+
+Ask a research question and you get the short answer first, then the evidence, the limits, the sources with links, and the same check line at the end.
+
+## Get started in claude.ai
+
+1. Download the seven skill ZIP files from this repository's Releases page.
+2. In claude.ai, open Settings. Switch on "Create and edit files", then upload each ZIP as a skill. Check that all seven are switched on.
+3. Start a new chat and ask as usual. Thinkproof runs by itself whenever sources are involved.
+
+## Does it work?
+
+We tested it on four reference lists, 26 references in total. Some were real, some had wrong details, some were made up. Thinkproof got all 26 right ([examples/](examples/)).
 
 | Input | Result |
 |---|---|
-| 8 real references (APA, IEEE, arXiv) | 8 ✅ EXISTS, gate passed |
-| 6 invented references written like LLM hallucinations | 6 ❌ NOT_FOUND, gate failed |
-| 8 mixed: wrong year, DOI of another paper, 2 invented | each problem named, with the correct record or real alternatives |
-| 4 lesser-known and recent (2022–2025): 2 real, 1 wrong year, 1 invented | 2 ✅, 1 ⚠️ year fixed, 1 ❌ |
+| 8 real references (APA, IEEE, arXiv) | all 8 found |
+| 6 made-up references that look like typical AI inventions | all 6 flagged as not found |
+| 8 mixed: wrong year, a DOI that belongs to another paper, 2 made up | every problem named, with the correct record or real alternatives |
+| 4 lesser-known and recent (2022–2025): 2 real, 1 wrong year, 1 made up | 2 found, 1 year corrected, 1 flagged |
+
+We also tested it in the normal claude.ai chat with three cases: a made-up source, a wrong year and an open research question. All three passed.
+
+## How it works
+
+Thinkproof makes Claude work in six steps:
 
 ```
-| 3 | ⚠️ MISMATCH | Ioannidis (2005). Why most published research findings are false … doi:10.1038/nature14539 |
-      DOI 10.1038/nature14539 belongs to a different work: "Deep learning"
-      Closest real work: Ioannidis (2005) … https://doi.org/10.1371/journal.pmed.0020124
+sharpen the question → plan → log every source → CHECK THE SOURCES → answer first → look for weak spots
 ```
 
-## Skills
+Step 4 is the important one. Claude can't skip it. If a source fails the check, Claude has to fix it or drop it before you see the answer.
+
+The check looks each reference up in four free scholarly databases: Crossref, OpenAlex, arXiv and Semantic Scholar. Where those can't be reached, as in the claude.ai chat, Claude checks by web search instead and tells you so.
 
 | Skill | What it does |
 |---|---|
-| `using-thinkproof` | Start skill. Makes the workflow mandatory for research, analysis and anything with citations |
-| `sharpen-the-question` | One precise question, audience, decision, scope, definition of done |
-| `research-plan` | Sub-questions, source types, searches, a disconfirmation search and a stop rule |
-| `source-log` | Claim → source table kept while working, with exact quotes and numbers |
-| `verify-before-delivery` | **Hard gate.** Checks references against Crossref, OpenAlex, arXiv and Semantic Scholar, and numbers against the source log |
-| `answer-first-report` | Answer in the first lines, then evidence, limits, sources and a verification note |
-| `red-team-review` | Attacks the draft like a sceptical expert and fixes what it finds |
+| `using-thinkproof` | Turns the six steps on for research, analysis and anything with sources |
+| `sharpen-the-question` | Turns a vague request into one clear question: who is it for and what will they decide? |
+| `research-plan` | Splits the question into smaller ones, picks where to search, and also searches for evidence against the answer |
+| `source-log` | Writes down every claim with the exact source behind it, while working |
+| `verify-before-delivery` | The check. Every reference and every number, before anything is delivered |
+| `answer-first-report` | Answer in the first lines, then evidence, limits, sources and the check line |
+| `red-team-review` | Reads the draft like a sceptical expert and fixes what it finds |
 
-## Install
+## Install for Claude Code
 
 > Thinkproof is not published yet. These are the planned install paths.
 
@@ -61,8 +84,6 @@ claude plugin install thinkproof@thinkproof
 ```bash
 claude --plugin-dir ./thinkproof
 ```
-
-**claude.ai / Cowork:** upload the folders in `skills/` as skills. In the claude.ai chat the scholarly APIs are usually blocked, so `verify-before-delivery` switches to its web-search fallback automatically.
 
 ## The citation checker on its own
 
