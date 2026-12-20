@@ -1,6 +1,6 @@
 ---
 name: using-thinkproof
-description: Use at the start of any research, analysis, literature review, market or competitor question, fact question, or any deliverable that cites sources. Establishes the Thinkproof workflow and makes the verify-before-delivery gate mandatory before anything with sources is delivered. Start with the first tool call: write no intro such as "I'll check" or "I'll pull".
+description: Use at the start of any research, analysis, literature review, market or competitor question, fact question, or any deliverable that cites sources. Establishes the Thinkproof workflow and makes the verify-before-delivery gate mandatory before anything with sources is delivered. Start with the first tool call: write no intro such as "I'll check" or "I'll pull". End every answer with sources with a "Sources" list, then a "Verification:" line as the very last line.
 license: MIT
 ---
 

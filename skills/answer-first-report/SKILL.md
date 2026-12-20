@@ -36,6 +36,9 @@ Before sending, read your first two lines. If they don't answer the question, re
    `Verification: X of Y references checked (<method>, <date>). Result: A exist, B corrected, C not found. N numbers checked.`
    Method is "Crossref/OpenAlex/arXiv/Semantic Scholar" or "web search, fallback mode".
 
+**Fixed ending.** The message ends with: Sources, then the verification note, nothing after it.
+If you want to offer a follow-up ("Want a one-page doc?"), put it before Sources or leave it out.
+
 ## Style
 
 - Plain language. Short sentences. Numbers with unit and year.
