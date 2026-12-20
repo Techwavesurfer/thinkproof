@@ -25,7 +25,7 @@ Real runs on four bibliographies ([examples/](examples/)), 26 of 26 references j
 | 8 real references (APA, IEEE, arXiv) | 8 ✅ EXISTS, gate passed |
 | 6 invented references written like LLM hallucinations | 6 ❌ NOT_FOUND, gate failed |
 | 8 mixed: wrong year, DOI of another paper, 2 invented | each problem named, with the correct record or real alternatives |
-| 4 recent or obscure (2020–2024), one with a wrong year, one invented | 2 ✅, 1 ⚠️ year fixed, 1 ❌ |
+| 4 lesser-known and recent (2022–2025): 2 real, 1 wrong year, 1 invented | 2 ✅, 1 ⚠️ year fixed, 1 ❌ |
 
 ```
 | 3 | ⚠️ MISMATCH | Ioannidis (2005). Why most published research findings are false … doi:10.1038/nature14539 |
