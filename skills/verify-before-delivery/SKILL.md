@@ -71,10 +71,14 @@ Mark each `OK` or `FIX`. Fix every `FIX` before delivery.
 
 When the user only asked to check references, **open your reply with the verdict** ("Two of your four
 references need fixing, one could not be found."), then the table. Put how you checked (script or web-search
-fallback, blocked APIs) in one line at the end, not at the top.
+fallback, blocked APIs) in one line at the end, not at the top. Write nothing before your first tool call
+(no "I'll check …"): the verdict is the first text the user sees.
 
-Always include a short verification note at the end of the deliverable, e.g.:
-> Verification: 12 references checked against Crossref, OpenAlex, arXiv and Semantic Scholar on 2026-12-20 – 12 exist. 9 numbers checked against sources – all match.
+Always end with the verification note in this exact pattern:
+> Verification: X of Y references checked (<method>, <date>). Result: A exist, B corrected, C not found. N numbers checked.
+
+Example: "Verification: 3 of 3 references checked (web search, fallback mode, 2026-12-20). Result: 2 exist, 1 not found."
+When you give a corrected list, write each DOI or URL out in full so it survives copy and paste.
 
 ## Optional settings (environment variables)
 

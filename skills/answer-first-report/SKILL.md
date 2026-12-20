@@ -18,6 +18,8 @@ Busy readers decide after the first three lines whether to keep reading. Give th
 not "Steps 4–6 done", not "The APIs were blocked so I used web search". Everything about how you worked
 (steps, tools, fallback mode, verification) goes into the verification note **at the end**.
 
+This also applies to text before and between tool calls: write none. No "I'll check …", no "Step 1/6 …".
+
 Before sending, read your first two lines. If they don't answer the question, rewrite them.
 
 ## Structure
@@ -27,10 +29,12 @@ Before sending, read your first two lines. If they don't answer the question, re
 3. **Key evidence** (3–7 bullets). Each bullet = one claim + its citation `[S3]`. Strongest first.
 4. **What would change this answer**. The best counter-evidence found and what would flip the conclusion.
 5. **Limits**. What could not be checked (paywalls, missing data, time box).
-6. **Sources**. Full references from the source log, in one consistent style, with DOI or URL.
-7. **Verification note** (last line). The one-line result from `verify-before-delivery`, including the
-   mode, e.g. "Verification: 7 references checked by web search (fallback mode) on 2026-12-20 – all exist;
-   9 numbers match their sources."
+6. **Sources** (always, even when the chat shows inline citation chips). A heading "Sources", then one line
+   per source: authors, year, title, journal or publisher, and the full `https://doi.org/…` or URL written out.
+   Chips get lost when the user copies the answer; this list does not.
+7. **Verification note** (last line, exact pattern):
+   `Verification: X of Y references checked (<method>, <date>). Result: A exist, B corrected, C not found. N numbers checked.`
+   Method is "Crossref/OpenAlex/arXiv/Semantic Scholar" or "web search, fallback mode".
 
 ## Style
 
