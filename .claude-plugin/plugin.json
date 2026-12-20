@@ -1,0 +1,14 @@
+{
+  "name": "thinkproof",
+  "displayName": "Thinkproof",
+  "version": "0.1.0",
+  "description": "Research & analysis with a hard fact-check gate: sharpen the question, plan, log every source, verify citations against Crossref, OpenAlex, arXiv and Semantic Scholar, then deliver an answer-first report that survived a red-team review.",
+  "author": {
+    "name": "Thinkproof contributors"
+  },
+  "license": "MIT",
+  "keywords": ["research", "analysis", "fact-check", "citations", "hallucination", "verification", "literature-review"],
+  "network": {
+    "hosts": ["api.crossref.org", "api.openalex.org", "export.arxiv.org", "api.semanticscholar.org"]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "thinkproof",
+  "description": "Thinkproof: research skills with a hard fact-check gate",
+  "owner": {
+    "name": "Thinkproof contributors"
+  },
+  "plugins": [
+    {
+      "name": "thinkproof",
+      "description": "Research & analysis with a hard fact-check gate: verified citations, logged sources, answer-first reports.",
+      "version": "0.1.0",
+      "source": "./"
+    }
+  ]
+}

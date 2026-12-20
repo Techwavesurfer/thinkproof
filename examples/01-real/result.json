@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "checked_at": "2026-12-20 15:02 UTC",
+    "version": "0.1.0",
+    "license": {
+      "tier": "free",
+      "license_key_present": "no",
+      "note": "License keys have no effect in this version."
+    }
+  },
+  "results": [
+    {
+      "reference": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. arXiv:1706.03762",
+      "parsed": {
+        "title": "Attention is all you need",
+        "first_author": "Vaswani",
+        "year": 2017,
+        "doi": null,
+        "arxiv_id": "1706.03762"
+      },
+      "checked": [
+        "arXiv ID"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Attention Is All You Need",
+        "authors": [
+          "Vaswani",
+          "Shazeer",
+          "Parmar",
+          "Uszkoreit",
+          "Jones"
+        ],
+        "year": 2017,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.1706.03762",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "source": "arXiv"
+      }
+    },
+    {
+      "reference": "LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521(7553), 436-444. https://doi.org/10.1038/nature14539",
+      "parsed": {
+        "title": "Deep learning",
+        "first_author": "LeCun",
+        "year": 2015,
+        "doi": "10.1038/nature14539",
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref DOI"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Deep learning",
+        "authors": [
+          "LeCun",
+          "Bengio",
+          "Hinton"
+        ],
+        "year": 2015,
+        "venue": "Nature",
+        "doi": "10.1038/nature14539",
+        "url": "https://doi.org/10.1038/nature14539",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk. Econometrica, 47(2), 263-291. doi:10.2307/1914185",
+      "parsed": {
+        "title": "Prospect theory: An analysis of decision under risk",
+        "first_author": "Kahneman",
+        "year": 1979,
+        "doi": "10.2307/1914185",
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref DOI"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Prospect Theory: An Analysis of Decision under Risk",
+        "authors": [
+          "Kahneman",
+          "Tversky"
+        ],
+        "year": 1979,
+        "venue": "Econometrica",
+        "doi": "10.2307/1914185",
+        "url": "https://doi.org/10.2307/1914185",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Ioannidis, J. P. A. (2005). Why most published research findings are false. PLoS Medicine, 2(8), e124. https://doi.org/10.1371/journal.pmed.0020124",
+      "parsed": {
+        "title": "Why most published research findings are false",
+        "first_author": "Ioannidis",
+        "year": 2005,
+        "doi": "10.1371/journal.pmed.0020124",
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref DOI"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Why Most Published Research Findings Are False",
+        "authors": [
+          "Ioannidis"
+        ],
+        "year": 2005,
+        "venue": "PLoS Medicine",
+        "doi": "10.1371/journal.pmed.0020124",
+        "url": "https://doi.org/10.1371/journal.pmed.0020124",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "K. He, X. Zhang, S. Ren, and J. Sun, \"Deep residual learning for image recognition,\" in Proc. IEEE CVPR, 2016, pp. 770-778.",
+      "parsed": {
+        "title": "Deep residual learning for image recognition",
+        "first_author": "He",
+        "year": 2016,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Deep Residual Learning for Image Recognition",
+        "authors": [
+          "He",
+          "Zhang",
+          "Ren",
+          "Sun"
+        ],
+        "year": 2016,
+        "venue": "2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR)",
+        "doi": "10.1109/cvpr.2016.90",
+        "url": "https://doi.org/10.1109/cvpr.2016.90",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. Proceedings of NAACL-HLT 2019, 4171-4186.",
+      "parsed": {
+        "title": "BERT: Pre-training of deep bidirectional transformers for language understanding",
+        "first_author": "Devlin",
+        "year": 2019,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "authors": [
+          "Devlin",
+          "Chang",
+          "Lee",
+          "Toutanova"
+        ],
+        "year": 2019,
+        "venue": "Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers)",
+        "doi": "10.18653/v1/n19-1423",
+        "url": "https://doi.org/10.18653/v1/n19-1423",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., Ishii, E., Bang, Y. J., Madotto, A., & Fung, P. (2023). Survey of hallucination in natural language generation. ACM Computing Surveys, 55(12), 1-38. https://doi.org/10.1145/3571730",
+      "parsed": {
+        "title": "Survey of hallucination in natural language generation",
+        "first_author": "Ji",
+        "year": 2023,
+        "doi": "10.1145/3571730",
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref DOI"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Survey of Hallucination in Natural Language Generation",
+        "authors": [
+          "Ji",
+          "Lee",
+          "Frieske",
+          "Yu",
+          "Su"
+        ],
+        "year": 2023,
+        "venue": "ACM Computing Surveys",
+        "doi": "10.1145/3571730",
+        "url": "https://doi.org/10.1145/3571730",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Brown, T. B., Mann, B., Ryder, N., et al. (2020). Language models are few-shot learners. arXiv:2005.14165",
+      "parsed": {
+        "title": "Language models are few-shot learners",
+        "first_author": "Brown",
+        "year": 2020,
+        "doi": null,
+        "arxiv_id": "2005.14165"
+      },
+      "checked": [
+        "arXiv ID"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Language Models are Few-Shot Learners",
+        "authors": [
+          "Brown",
+          "Mann",
+          "Ryder",
+          "Subbiah",
+          "Kaplan"
+        ],
+        "year": 2020,
+        "venue": "arXiv",
+        "doi": "10.48550/arxiv.2005.14165",
+        "url": "https://arxiv.org/abs/2005.14165",
+        "source": "arXiv"
+      }
+    }
+  ]
+}

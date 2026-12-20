@@ -1,0 +1,360 @@
+{
+  "meta": {
+    "checked_at": "2026-12-20 15:05 UTC",
+    "version": "0.1.0",
+    "license": {
+      "tier": "free",
+      "license_key_present": "no",
+      "note": "License keys have no effect in this version."
+    }
+  },
+  "results": [
+    {
+      "reference": "LeCun, Y., Bengio, Y., & Hinton, G. (2017). Deep learning. Nature, 521, 436-444.",
+      "parsed": {
+        "title": "Deep learning",
+        "first_author": "LeCun",
+        "year": 2017,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search",
+        "OpenAlex search",
+        "Semantic Scholar match",
+        "arXiv search"
+      ],
+      "status": "MISMATCH",
+      "issues": [
+        "year: index has 2015"
+      ],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Deep learning",
+        "authors": [
+          "LeCun",
+          "Bengio",
+          "Hinton"
+        ],
+        "year": 2015,
+        "venue": "Nature",
+        "doi": "10.1038/nature14539",
+        "url": "https://doi.org/10.1038/nature14539",
+        "source": "Crossref"
+      },
+      "alternatives": [
+        {
+          "title": "Deep learning for AI",
+          "authors": [
+            "Bengio",
+            "Lecun",
+            "Hinton"
+          ],
+          "year": 2021,
+          "venue": "Communications of the ACM",
+          "url": "https://doi.org/10.1145/3448250",
+          "source": "Crossref"
+        },
+        {
+          "title": "Deep Learning with Python",
+          "authors": [
+            "Chollet"
+          ],
+          "year": 2017,
+          "venue": "",
+          "url": "https://openalex.org/W2784570262",
+          "source": "OpenAlex"
+        }
+      ]
+    },
+    {
+      "reference": "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131. doi:10.1126/science.185.4157.1124",
+      "parsed": {
+        "title": "Judgment under uncertainty: Heuristics and biases",
+        "first_author": "Tversky",
+        "year": 1974,
+        "doi": "10.1126/science.185.4157.1124",
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref DOI"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 0.9,
+      "match": {
+        "title": "Judgment under Uncertainty: Heuristics and Biases: Biases in judgments reveal some heuristics of thinking under uncertainty.",
+        "authors": [
+          "Tversky",
+          "Kahneman"
+        ],
+        "year": 1974,
+        "venue": "Science",
+        "doi": "10.1126/science.185.4157.1124",
+        "url": "https://doi.org/10.1126/science.185.4157.1124",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Ioannidis, J. P. A. (2005). Why most published research findings are false. PLoS Medicine, 2(8), e124. doi:10.1038/nature14539",
+      "parsed": {
+        "title": "Why most published research findings are false",
+        "first_author": "Ioannidis",
+        "year": 2005,
+        "doi": "10.1038/nature14539",
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref DOI",
+        "Crossref search",
+        "OpenAlex search",
+        "Semantic Scholar match",
+        "arXiv search"
+      ],
+      "status": "MISMATCH",
+      "issues": [
+        "DOI 10.1038/nature14539 belongs to a different work: \"Deep learning\""
+      ],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Why Most Published Research Findings Are False",
+        "authors": [
+          "Ioannidis"
+        ],
+        "year": 2005,
+        "venue": "PLoS Medicine",
+        "doi": "10.1371/journal.pmed.0020124",
+        "url": "https://doi.org/10.1371/journal.pmed.0020124",
+        "source": "Crossref"
+      },
+      "alternatives": [
+        {
+          "title": "Why Most Published Research Findings Are False: Author's Reply to Goodman and Greenland",
+          "authors": [
+            "Ioannidis"
+          ],
+          "year": 2007,
+          "venue": "PLoS Medicine",
+          "url": "https://doi.org/10.1371/journal.pmed.0040215",
+          "source": "Crossref"
+        },
+        {
+          "title": "Correction: Why Most Published Research Findings Are False",
+          "authors": [
+            "Ioannidis"
+          ],
+          "year": 2022,
+          "venue": "PLOS Medicine",
+          "url": "https://doi.org/10.1371/journal.pmed.1004085",
+          "source": "Crossref"
+        }
+      ]
+    },
+    {
+      "reference": "Wang, L., Brooks, E., & Kim, S. (2023). Hallucination-free retrieval-augmented generation for legal research tools. Stanford Law Review, 75(4), 901-948.",
+      "parsed": {
+        "title": "Hallucination-free retrieval-augmented generation for legal research tools",
+        "first_author": "Wang",
+        "year": 2023,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search",
+        "OpenAlex search",
+        "Semantic Scholar match",
+        "arXiv search"
+      ],
+      "status": "NOT_FOUND",
+      "issues": [
+        "no index has a work with this title"
+      ],
+      "title_similarity": 0.652,
+      "match": null,
+      "alternatives": [
+        {
+          "title": "LRAGE: Legal Retrieval Augmented Generation Evaluation Tool",
+          "authors": [
+            "Park",
+            "Oh",
+            "Choi"
+          ],
+          "year": 2025,
+          "venue": "arXiv",
+          "url": "https://doi.org/10.48550/arxiv.2504.01840",
+          "source": "OpenAlex"
+        },
+        {
+          "title": "Hallucination‐Free? Assessing the Reliability of Leading AI Legal Research Tools",
+          "authors": [
+            "Magesh",
+            "Surani",
+            "Dahl"
+          ],
+          "year": 2025,
+          "venue": "Journal of Empirical Legal Studies",
+          "url": "https://doi.org/10.1111/jels.12413",
+          "source": "OpenAlex"
+        },
+        {
+          "title": "Retrieval-Augmented Generation (RAG)",
+          "authors": [
+            "Klesel",
+            "Wittmann"
+          ],
+          "year": 2025,
+          "venue": "Business & Information Systems Engineering",
+          "url": "https://doi.org/10.1007/s12599-025-00945-3",
+          "source": "OpenAlex"
+        }
+      ]
+    },
+    {
+      "reference": "Lewis, P., Perez, E., Piktus, A., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. Advances in Neural Information Processing Systems, 33, 9459-9474.",
+      "parsed": {
+        "title": "Retrieval-augmented generation for knowledge-intensive NLP tasks",
+        "first_author": "Lewis",
+        "year": 2020,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search",
+        "OpenAlex search"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "authors": [
+          "Lewis",
+          "Perez",
+          "Piktus",
+          "Petroni",
+          "Karpukhin"
+        ],
+        "year": 2020,
+        "venue": "neural information processing systems",
+        "doi": "10.48550/arxiv.2005.11401",
+        "url": "https://doi.org/10.48550/arxiv.2005.11401",
+        "source": "OpenAlex"
+      }
+    },
+    {
+      "reference": "Silver, D., Huang, A., Maddison, C. J., et al. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529(7587), 484-489.",
+      "parsed": {
+        "title": "Mastering the game of Go with deep neural networks and tree search",
+        "first_author": "Silver",
+        "year": 2016,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Mastering the game of Go with deep neural networks and tree search",
+        "authors": [
+          "Silver",
+          "Huang",
+          "Maddison",
+          "Guez",
+          "Sifre"
+        ],
+        "year": 2016,
+        "venue": "Nature",
+        "doi": "10.1038/nature16961",
+        "url": "https://doi.org/10.1038/nature16961",
+        "source": "Crossref"
+      }
+    },
+    {
+      "reference": "Okafor, C. (2021). Auditing citation accuracy in generative AI writing tools. Journal of Information Ethics, 30(2), 45-63.",
+      "parsed": {
+        "title": "Auditing citation accuracy in generative AI writing tools",
+        "first_author": "Okafor",
+        "year": 2021,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search",
+        "OpenAlex search",
+        "Semantic Scholar match",
+        "arXiv search"
+      ],
+      "status": "NOT_FOUND",
+      "issues": [
+        "no index has a work with this title"
+      ],
+      "title_similarity": 0.636,
+      "match": null,
+      "alternatives": [
+        {
+          "title": "When AI invents evidence: evaluating citation accuracy in generative AI-generated academic writing",
+          "authors": [
+            "innocent"
+          ],
+          "year": 2026,
+          "venue": "BMC Research Notes",
+          "url": "https://doi.org/10.1186/s13104-026-08129-2",
+          "source": "Crossref"
+        },
+        {
+          "title": "A Citation Verification Tool for Generative AI-Assisted Research Writing",
+          "authors": [
+            "Teo",
+            "Xiang"
+          ],
+          "year": 2025,
+          "venue": "",
+          "url": "https://doi.org/10.2139/ssrn.5509960",
+          "source": "Crossref"
+        },
+        {
+          "title": "Sentiment Analysis in the Age of Generative AI",
+          "authors": [
+            "Krugmann",
+            "Hartmann"
+          ],
+          "year": 2024,
+          "venue": "Customer Needs and Solutions",
+          "url": "https://doi.org/10.1007/s40547-024-00143-4",
+          "source": "OpenAlex"
+        }
+      ]
+    },
+    {
+      "reference": "Kahneman, D. (2011). Thinking, fast and slow. New York: Farrar, Straus and Giroux.",
+      "parsed": {
+        "title": "Thinking, fast and slow",
+        "first_author": "Kahneman",
+        "year": 2011,
+        "doi": null,
+        "arxiv_id": null
+      },
+      "checked": [
+        "Crossref search",
+        "OpenAlex search"
+      ],
+      "status": "EXISTS",
+      "issues": [],
+      "title_similarity": 1.0,
+      "match": {
+        "title": "Thinking, Fast and Slow",
+        "authors": [
+          "Kahneman"
+        ],
+        "year": 2011,
+        "venue": "",
+        "doi": null,
+        "url": "https://openalex.org/W2752099845",
+        "source": "OpenAlex"
+      }
+    }
+  ]
+}

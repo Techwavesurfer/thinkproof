@@ -1,0 +1,9 @@
+# Example 3: mixed list, like a real draft. Expected per line in expected.md
+LeCun, Y., Bengio, Y., & Hinton, G. (2017). Deep learning. Nature, 521, 436-444.
+Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124-1131. doi:10.1126/science.185.4157.1124
+Ioannidis, J. P. A. (2005). Why most published research findings are false. PLoS Medicine, 2(8), e124. doi:10.1038/nature14539
+Wang, L., Brooks, E., & Kim, S. (2023). Hallucination-free retrieval-augmented generation for legal research tools. Stanford Law Review, 75(4), 901-948.
+Lewis, P., Perez, E., Piktus, A., et al. (2020). Retrieval-augmented generation for knowledge-intensive NLP tasks. Advances in Neural Information Processing Systems, 33, 9459-9474.
+Silver, D., Huang, A., Maddison, C. J., et al. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529(7587), 484-489.
+Okafor, C. (2021). Auditing citation accuracy in generative AI writing tools. Journal of Information Ethics, 30(2), 45-63.
+Kahneman, D. (2011). Thinking, fast and slow. New York: Farrar, Straus and Giroux.
