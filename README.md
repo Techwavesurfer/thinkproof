@@ -13,6 +13,10 @@ You ask an AI for sources for your essay, thesis or report. You get a neat list.
 
 Thinkproof is a set of seven skills for Claude. Before Claude gives you an answer with sources, it has to check every one of them. It flags the fake ones, fixes wrong details and tells you how it checked.
 
+<p align="center">
+  <img src="assets/demo.png" alt="Three references checked: LeCun, Bengio and Hinton (2015) exists. Smith and Patel (2021) was not found. Kahneman and Tversky (1979) has the wrong pages." width="900">
+</p>
+
 ## What you get
 
 Paste in a reference list and ask "Are these correct?". You get back something like this:
@@ -51,7 +55,7 @@ We ran the same three chat tests in Gemini and ChatGPT on 20 December 2026, once
 - Gemini: 3 of 3 passed
 - ChatGPT: 3 of 3 passed
 
-In automated tests we asked Claude the same questions with and without Thinkproof, three times each. With Thinkproof, Claude gave a link you can check for every real source 3 times out of 3. Without it, 0 times out of 3.
+We also asked Claude the same questions with and without Thinkproof, three times each. Claude often spots a made-up source on its own. The difference is in how it checks. In the made-up source test, Claude without Thinkproof sometimes judged the list from memory when it couldn't reach the databases. With Thinkproof, it looked the sources up every time.
 
 ## How it works
 
