@@ -1,9 +1,18 @@
 # Thinkproof for ChatGPT and Gemini
 
-The same method as the Claude version, written as one set of instructions for a custom GPT or a Gemini Gem. References are checked with the assistant's web search.
+The same method as the Claude version, written as one set of instructions. ChatGPT and Gemini check the references with their own web search.
 
-- [instructions.md](instructions.md): the instructions to paste (about 5,000 characters, under ChatGPT's 8,000 limit)
-- [chatgpt.md](chatgpt.md): name, description, conversation starters and settings for a custom GPT
-- [gemini.md](gemini.md): the same for a Gemini Gem
+- [instructions.md](instructions.md): the instructions both versions use
+- [chatgpt.md](chatgpt.md): set it up as a private ChatGPT plugin
+- [gemini.md](gemini.md): set it up as a Gemini skill
 
-These versions have no script and no automatic start. They are a first release and less tested than the Claude version.
+In both, type @thinkproof before your question.
+
+## Test results
+
+We ran the same three chat tests as for Claude on 20 December 2026: a made-up source, a wrong year and an open research question.
+
+- Gemini: 3 of 3 passed
+- ChatGPT: 3 of 3 passed
+
+Each test ran once, so these versions are less tested than the Claude version. They don't include the citation script.

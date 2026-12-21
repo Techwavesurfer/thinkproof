@@ -1,17 +1,20 @@
-# Thinkproof for Gemini (Gem)
+# Thinkproof for Gemini
 
-Create it at gemini.google.com → Gems → New Gem.
+Thinkproof runs in Gemini as a skill.
 
-**Name**
-Thinkproof
+## Set it up
 
-**Description** (if asked)
-Catches fake and wrong citations before you hand in your work. Checks every reference against doi.org, Crossref, OpenAlex and arXiv.
+1. Open gemini.google.com and go to Customize → Skills → Create (in German: Anpassen → Skills → Erstellen).
+2. Fill in the three fields:
+   - **Name:** thinkproof
+   - **Description:** Catches fake and wrong citations before you hand in your work. Checks every reference against doi.org, Crossref, OpenAlex and arXiv.
+   - **Instructions:** the full text of [instructions.md](instructions.md)
+3. Click Create.
 
-**Instructions**
-Paste the full text of [instructions.md](instructions.md).
+## Use it
 
-**Knowledge**
-None needed.
+Type @thinkproof before your question. Without it, Gemini may skip the check. For example:
 
-Gemini uses Google Search on its own. If an answer shows no searches, add "Check each reference with Google Search." to your message.
+- @thinkproof Are these citations real? Here is my bibliography:
+
+Test result: 3 of 3 chat tests passed (20 December 2026).

@@ -46,6 +46,11 @@ We tested it on four reference lists, 26 references in total. Some were real, so
 
 We also tested it in the normal claude.ai chat with three cases: a made-up source, a wrong year and an open research question. All three passed.
 
+We ran the same three chat tests in Gemini and ChatGPT on 20 December 2026, once each:
+
+- Gemini: 3 of 3 passed
+- ChatGPT: 3 of 3 passed
+
 In automated tests we asked Claude the same questions with and without Thinkproof, three times each. With Thinkproof, Claude gave a link you can check for every real source 3 times out of 3. Without it, 0 times out of 3.
 
 ## How it works
@@ -72,7 +77,10 @@ The check looks each reference up in four free scholarly databases: Crossref, Op
 
 ## Also for ChatGPT and Gemini
 
-You can use the same method as a custom GPT in ChatGPT or as a Gem in Gemini. Copy the instructions from the [platforms](platforms/) folder and follow the short setup notes there. These versions check references with the assistant's web search. They are newer and less tested than the Claude version.
+Both use the same [instructions](platforms/instructions.md) and check references with their own web search.
+
+- **ChatGPT:** go to Plugins → Add → Create plugin and ask for a private plugin called "Thinkproof" with one skill, using our instructions. Then type @Thinkproof before your question. [Step by step](platforms/chatgpt.md)
+- **Gemini:** go to Customize → Skills → Create, name the skill "thinkproof" and paste our instructions. Then type @thinkproof before your question. Without it, Gemini may skip the check. [Step by step](platforms/gemini.md)
 
 ## Install for Claude Code
 
